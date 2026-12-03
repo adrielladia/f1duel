@@ -1,0 +1,13 @@
+Package: f1duel
+Title: Teammate Head-to-Head Analysis for the 2025 Formula 1 Season
+Version: 0.1.0
+Authors@R: 
+    person("Adriel", "YourLastName", email = "you@usf.edu", role = c("aut", "cre"))
+Description: Compares Formula 1 teammates using 2025 race and qualifying
+    results. Includes head-to-head records, share of team points, positions
+    gained, and retirement rates, with a season class and print, summary,
+    and plot methods.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
